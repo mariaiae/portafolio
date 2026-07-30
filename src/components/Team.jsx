@@ -129,7 +129,7 @@ const Team = ({ isTechMode }) => {
                         className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium shrink-0 transition-all ${isTechMode ? 'bg-green-500/10 text-green-400 hover:bg-green-500/20 border border-green-500/30 hover:scale-105' : 'bg-neutral-100 text-neutral-700 hover:bg-neutral-200 border border-neutral-200 hover:scale-105'}`}
                       >
                         <MessageCircle size={14} />
-                        <span>Chat WhatsApp</span>
+                        <span>Contacto</span>
                       </a>
                     )}
                   </div>
