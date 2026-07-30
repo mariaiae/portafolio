@@ -12,7 +12,7 @@ export default function Header({ isTechMode, handleToggle, hasToggled }) {
           <div className="flex items-center space-x-2">
             <Hexagon className="h-6 w-6 text-neutral-900" />
             <span className="font-sans font-bold text-xl tracking-tight text-neutral-900">
-              DigitalDuo
+              CDH SaaS
             </span>
           </div>
 

@@ -76,7 +76,7 @@ const Team = ({ isTechMode }) => {
             className={`text-4xl md:text-5xl tracking-tight transition-colors duration-500 ${isTechMode ? 'text-green-400 font-normal' : 'font-bold text-neutral-900'
               }`}
           >
-            {isTechMode ? 'load_team_manifest();' : 'La dupla'}
+            {isTechMode ? 'load_team_manifest();' : 'La dupla '}
           </h2>
         </div>
 
@@ -122,9 +122,9 @@ const Team = ({ isTechMode }) => {
                       {content.name}
                     </h3>
                     {card.whatsapp && (
-                      <a 
-                        href={card.whatsapp} 
-                        target="_blank" 
+                      <a
+                        href={card.whatsapp}
+                        target="_blank"
                         rel="noopener noreferrer"
                         className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium shrink-0 transition-all ${isTechMode ? 'bg-green-500/10 text-green-400 hover:bg-green-500/20 border border-green-500/30 hover:scale-105' : 'bg-neutral-100 text-neutral-700 hover:bg-neutral-200 border border-neutral-200 hover:scale-105'}`}
                       >

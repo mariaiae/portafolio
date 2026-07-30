@@ -23,7 +23,7 @@ const Footer = ({ isTechMode }) => {
                 <span className="text-neutral-600 mr-2">&gt;</span>
                 system_exit(0);
                 <span className="text-neutral-600 ml-4">
-                  {'// © 2025 [Nombre Colectivo] | Transmedia + Automatización | loc: COLOMBIA'}
+                  {'// © 2026 CDH SaaS | Transmedia + Automatización | loc: COLOMBIA'}
                 </span>
               </p>
               <div className="flex items-center gap-2">
@@ -37,7 +37,7 @@ const Footer = ({ isTechMode }) => {
             /* ── Strategy Mode Layout ── */
             <div className="flex flex-col md:flex-row items-center justify-between gap-4">
               <p className="text-neutral-500 text-sm text-center md:text-left">
-                © 2026 [Nombre Colectivo]{' '}
+                © 2026 CDH SaaS{' '}
                 <span className="text-neutral-300 mx-1">•</span>{' '}
                 Estrategia Transmedia + Automatización{' '}
                 <span className="text-neutral-300 mx-1">•</span>{' '}
