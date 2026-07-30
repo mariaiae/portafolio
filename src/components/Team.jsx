@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { MessageCircle } from 'lucide-react';
 
 const containerVariants = {
   hidden: {},
@@ -32,8 +33,8 @@ const cards = [
       desc: 'Executing UX algorithms and compiling interactive narrative structures.',
       tags: ['[ux: active]', '[transmedia: compiled]', '[frontend: deployed]'],
     },
-    imageUrl:
-      '/foto_maria.jpg',
+    imageUrl: '/foto_maria.jpg',
+    whatsapp: 'https://wa.me/573217970025',
   },
   {
     strategy: {
@@ -48,8 +49,8 @@ const cards = [
       desc: 'Deploying scalable backend services and automated data pipelines.',
       tags: ['[node.js: running]', '[arch: v2.1]', '[automation: online]'],
     },
-    imageUrl:
-      '/foto_henry.jpeg',
+    imageUrl: '/foto_henry.jpeg',
+    whatsapp: 'https://wa.me/573245769748',
   },
 ];
 
@@ -110,15 +111,28 @@ const Team = ({ isTechMode }) => {
 
                 {/* Card Content */}
                 <div className="p-8">
-                  {/* Name */}
-                  <h3
-                    className={`text-xl mb-1 transition-colors duration-500 ${isTechMode
-                      ? 'text-green-400 font-normal tracking-tight'
-                      : 'font-bold text-neutral-900'
-                      }`}
-                  >
-                    {content.name}
-                  </h3>
+                  {/* Name & Contact */}
+                  <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-2 gap-3 sm:gap-2">
+                    <h3
+                      className={`text-xl transition-colors duration-500 ${isTechMode
+                        ? 'text-green-400 font-normal tracking-tight'
+                        : 'font-bold text-neutral-900'
+                        }`}
+                    >
+                      {content.name}
+                    </h3>
+                    {card.whatsapp && (
+                      <a 
+                        href={card.whatsapp} 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium shrink-0 transition-all ${isTechMode ? 'bg-green-500/10 text-green-400 hover:bg-green-500/20 border border-green-500/30 hover:scale-105' : 'bg-neutral-100 text-neutral-700 hover:bg-neutral-200 border border-neutral-200 hover:scale-105'}`}
+                      >
+                        <MessageCircle size={14} />
+                        <span>Chat WhatsApp</span>
+                      </a>
+                    )}
+                  </div>
 
                   {/* Role */}
                   <p
